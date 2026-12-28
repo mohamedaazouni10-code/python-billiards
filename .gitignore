@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+.DS_Store
+Thumbs.db
+*.mp4
+*.log
+
+!docs/Cue_Eight_Demo.mp4
